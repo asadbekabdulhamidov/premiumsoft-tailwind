@@ -1,0 +1,92 @@
+/* inter-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/inter-v18-latin-regular.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  src: url("../fonts/inter-v18-latin-500.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../fonts/inter-v18-latin-600.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/inter-v18-latin-700.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-800 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 800;
+  src: url("../fonts/inter-v18-latin-800.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-900 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 900;
+  src: url("../fonts/inter-v18-latin-900.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+@import "tailwindcss";
+
+@theme {
+  --primary-bg-color: #07072e;
+
+  --font-inter: "Inter", "sans-serif";
+}
+
+@layer components {
+  .align-elements {
+    @apply mx-auto w-full max-w-[1880px] px-[30px];
+  }
+  .primary-btn {
+    @apply cursor-pointer rounded-[200px] px-[40px] py-[12.28px] leading-[30.69px] font-[var(--font-inter)] font-medium text-white transition-all duration-300 hover:shadow-[0px_0px_29.6px_0px_rgb(135,56,246)];
+    background:
+      linear-gradient(
+        4.57deg,
+        rgba(0, 0, 0, 0.08) 36.637%,
+        rgba(0, 0, 0, 0) 50.924%
+      ),
+      radial-gradient(
+        100% 100% at 50% 0%,
+        rgba(255, 255, 255, 0.3),
+        rgba(255, 255, 255, 0) 100%
+      ),
+      linear-gradient(
+        89.43deg,
+        rgb(129, 70, 255) 0.043%,
+        rgb(153, 10, 207) 101.153%
+      );
+  }
+  .section-title {
+    @apply text-[32px] leading-[39px] font-bold text-white md:text-[56px] md:leading-[68px];
+  }
+
+  .card {
+    @apply flex max-w-[346px] flex-col justify-between rounded-[16px] border border-[rgba(255,255,255,0.06)] bg-[url('./images/png/card-bg.png')] bg-center bg-no-repeat p-6 pb-[27px] backdrop-blur-[4px] transition-all duration-300 hover:shadow-[0px_0px_88.9px_-9px_rgba(93,_80,_212,_0.86)];
+  }
+
+  .bg-section {
+    @apply bg-[url('./images/png/Ellipse-blur.png')] bg-contain bg-[left_-300px_bottom_-100px] bg-no-repeat;
+  }
+}

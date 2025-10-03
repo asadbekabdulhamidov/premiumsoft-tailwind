@@ -1,0 +1,814 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet" />
+  </head>
+  <body class="bg-[var(--primary-bg-color)] font-[var(--font-inter)]">
+    <!-- bg-[var(--primary-bg-color)] -->
+    <!-- header -->
+    <header
+      class="relative h-screen bg-[url('./images/png/hero-bg.png')] bg-cover bg-no-repeat"
+    >
+      <nav class="align-elements flex justify-between py-[25px]">
+        <a href="#"><img src="./images/svg/site-logo.svg" alt="" /></a>
+        <ul
+          class="hidden items-center gap-10 rounded-full border-[0.5px] border-white/30 px-[25px] py-4 md:flex"
+        >
+          <li class="text-white"><a href="#">Xizmatlar</a></li>
+          <li class="text-white"><a href="#">Loyihalarimiz</a></li>
+          <li class="text-white"><a href="#">FAQ</a></li>
+        </ul>
+        <div>
+          <button onclick="showSitebar()" class="cursor-pointer md:hidden">
+            <img src="./images/icons/bar.svg" alt="" />
+          </button>
+          <button class="primary-btn hidden md:block">
+            <a href="https://www.premiumsoft.uz/ru">Bog'lanish</a>
+          </button>
+        </div>
+        <!-- site bar -->
+        <div
+          id="sitebar"
+          class="fixed top-0 right-0 z-50 hidden h-screen w-full bg-gradient-to-tr from-[#5B42C2] to-[#0B0A34]"
+        >
+          <div
+            class="flex h-screen w-full flex-col items-center justify-center bg-[url('./images/png/sitebar-bg.png')] bg-cover bg-center"
+          >
+            <button
+              onclick="closeSitebar()"
+              class="absolute top-2.5 right-2.5 cursor-pointer"
+            >
+              <img src="./images/icons/close.svg" alt="" />
+            </button>
+            <ul
+              class="mt-[200px] flex flex-col gap-[60px] text-center text-[20px] font-extrabold text-white"
+            >
+              <li><a href="#">Xizmatlar</a></li>
+              <li><a href="#">Loyihalarimiz</a></li>
+              <li><a href="#">FAQ</a></li>
+            </ul>
+            <div class="mt-auto mb-[100px]">
+              <a
+                target="_blank"
+                href="https://www.premiumsoft.uz/uz"
+                class="mb-3 text-[22px] font-medium text-[rgba(255,255,255,0.6)]"
+              >
+                Biz bilan bog‘lanish
+              </a>
+              <a
+                class="text-[20px] font-extrabold text-white"
+                href="tell:+998 (73) 244 05 35"
+                >+998 (73) 244 05 35</a
+              >
+            </div>
+          </div>
+        </div>
+      </nav>
+      <!-- hero -->
+      <section class="pt-[99px] md:pt-[127px]">
+        <div class="align-elements flex flex-col items-center">
+          <div class="mb-[60px] md:mb-[70px]">
+            <h1
+              class="-webkit-background-clip: text; -webkit-text-fill-color: transparent mb-6 max-w-[1381px] bg-gradient-to-r from-[#C9BFFF] via-[#FFFFFF] to-[#C9BFFF] bg-clip-text text-center text-[44px] leading-[53px] font-bold text-transparent md:mb-[32px] md:text-[72px] md:leading-[87px]"
+            >
+              Mijozlaringiz qayerda bo'lsa, siz ham o'sha yerda bo'ling –
+              onlaynda!
+            </h1>
+            <p
+              class="text-center text-[18px] leading-[150%] text-white md:text-[20px]"
+            >
+              To'g'ri yasalgan sayt esa, ko'proq mijoz, ko'proq daromad degani.
+            </p>
+          </div>
+          <a class="primary-btn flex w-fit items-center gap-3" href="#"
+            >Loyihani boshlash
+            <img
+              src="./images/icons/arrow-narrow-right.svg"
+              alt="arrow ringht icons"
+          /></a>
+          <!-- socials -->
+          <div
+            class="right-[100px] hidden gap-4 md:mt-10 xl:absolute xl:flex xl:flex-col"
+          >
+            <a class="cursor-pointer" href="#"
+              ><img src="./images//icons/telegram.svg" alt="telegram icon"
+            /></a>
+            <a href="#"
+              ><img src="./images//icons/facebook.svg" alt="facebook"
+            /></a>
+            <a href="#"
+              ><img src="./images//icons/instagram.svg" alt="instagram"
+            /></a>
+            <a href="#"><img src="./images//icons/be.svg" alt="be" /></a>
+            <a href="#"
+              ><img src="./images//icons/linkedin.svg" alt="linkedin"
+            /></a>
+          </div>
+
+          <!-- md socials -->
+          <!-- socials -->
+          <div class="mt-7 hidden gap-4 md:flex xl:hidden">
+            <a href="#">
+              <img src="./images/icons/footer-telegram.svg" alt="" />
+            </a>
+            <a href="#">
+              <img src="./images/icons/footer-faceboook.svg" alt="" />
+            </a>
+            <a href="#">
+              <img src="./images/icons/footer-insta.svg" alt="" />
+            </a>
+            <a href="#">
+              <img src="./images/icons/footer-ba.svg" alt="" />
+            </a>
+            <a href="#">
+              <img src="./images/icons/footer-linkedin.svg" alt="" />
+            </a>
+          </div>
+        </div>
+      </section>
+      <div
+        class="absolute bottom-0 h-[300px] w-full bg-gradient-to-t from-[#07072e] to-transparent"
+      ></div>
+    </header>
+    <!-- main -->
+    <main class="">
+      <!-- biz haqimizda -->
+      <section class="pt-[50px]">
+        <div class="">
+          <div class="mb-12">
+            <h2 class="section-title mb-5 text-center md:mb-6">
+              Siz uchun nimalar qilamiz?
+            </h2>
+            <p
+              class="text-center text-[18px] leading-[190%] text-[#8F90B1] md:text-[20px]"
+            >
+              Biznesingiz va faoliyatingizni onlayn olamda tanitishga, butun
+              dunyoga ma’lumot yetkazishga yordam beramiz!
+            </p>
+          </div>
+          <!-- flex flex-wrap justify-center gap-6 pb-[114px] -->
+          <div
+            class="align-elements grid place-items-center items-stretch gap-6 pb-[114px] md:grid-cols-2 xl:flex xl:flex-wrap xl:justify-center"
+          >
+            <!-- card1 -->
+            <div
+              class="flex max-w-[343px] flex-col justify-between rounded-[16px] border border-[rgba(255,255,255,0.06)] bg-[url('./images/png/card-bg.png')] bg-center bg-no-repeat p-6 pb-[27px] backdrop-blur-[4px] transition-all duration-300 hover:shadow-[0px_0px_88.9px_-9px_rgba(93,_80,_212,_0.86)]"
+            >
+              <div class="mb-[66px]">
+                <img class="mb-6" src="./images/icons/card-icon1.svg" alt="" />
+                <h4 class="mb-6 text-[32px] text-white">Bizning saytlari</h4>
+                <p class="text-[18px] leading-[190%] text-[rgb(198,199,227)]">
+                  Biz sizning biznesingiz uchun zamonaviy, funksional va
+                  jozibali vebsaytlar yaratamiz. Tezkor, moslashuvchan va
+                  mijozlaringizga qulay yechimlar taklif qilamiz.
+                </p>
+              </div>
+              <a
+                class="primary-btn mx-auto flex w-fit items-center gap-3"
+                href=""
+                >Loyihani boshlash
+                <img src="./images/icons/arrow-narrow-right.svg" alt=""
+              /></a>
+            </div>
+            <!-- card2-->
+            <div
+              class="flex max-w-[343px] flex-col justify-between rounded-[16px] border border-[rgba(255,255,255,0.06)] bg-[url('./images/png/card-bg.png')] bg-center bg-no-repeat p-6 pb-[27px] backdrop-blur-[4px] transition-all duration-300 hover:shadow-[0px_0px_88.9px_-9px_rgba(93,_80,_212,_0.86)]"
+            >
+              <div class="mb-[66px]">
+                <img class="mb-6" src="./images/icons/card-icon2.svg" alt="" />
+                <h4 class="mb-6 text-[32px] text-white">Korporativ saytlar</h4>
+                <p class="text-[18px] leading-[190%] text-[rgb(198,199,227)]">
+                  Biz kompaniyangiz imidjini mustahkamlash va mijozlar
+                  ishonchini oshirish uchun zamonaviy, ishonchli va funksional
+                  korporativ saytlar yaratamiz
+                </p>
+              </div>
+              <a
+                class="primary-btn mx-auto flex w-fit items-center gap-3"
+                href=""
+                >Loyihani boshlash
+                <img src="./images/icons/arrow-narrow-right.svg" alt=""
+              /></a>
+            </div>
+            <!-- card3 -->
+            <div
+              class="flex max-w-[343px] flex-col justify-between rounded-[16px] border border-[rgba(255,255,255,0.06)] bg-[url('./images/png/card-bg.png')] bg-center bg-no-repeat p-6 pb-[27px] backdrop-blur-[4px] transition-all duration-300 hover:shadow-[0px_0px_88.9px_-9px_rgba(93,_80,_212,_0.86)]"
+            >
+              <div class="mb-[66px]">
+                <img class="mb-6" src="./images/icons/card-icon3.svg" alt="" />
+                <h4 class="mb-6 text-[32px] text-white">Internet-do‘konlar</h4>
+                <p class="text-[18px] leading-[190%] text-[rgb(198,199,227)]">
+                  Biz zamonaviy va qulay internet-do‘konlar yaratib, onlayn
+                  savdo jarayonlarini optimallashtirishga va mijozlar uchun
+                  samarali xarid tajribasini ta’minlashga yordam beramiz
+                </p>
+              </div>
+              <a
+                class="primary-btn mx-auto flex w-fit items-center gap-3"
+                href=""
+                >Loyihani boshlash
+                <img src="./images/icons/arrow-narrow-right.svg" alt=""
+              /></a>
+            </div>
+
+            <!-- card4 -->
+            <div
+              class="flex max-w-[343px] flex-col justify-between rounded-[16px] border border-[rgba(255,255,255,0.06)] bg-[url('./images/png/card-bg.png')] bg-center bg-no-repeat p-6 pb-[27px] backdrop-blur-[4px] transition-all duration-300 hover:shadow-[0px_0px_88.9px_-9px_rgba(93,_80,_212,_0.86)]"
+            >
+              <div class="mb-[66px]">
+                <img class="mb-6" src="./images/icons/card-icon3.svg" alt="" />
+                <h4 class="mb-6 text-[32px] text-white">Landing sahifalar</h4>
+                <p class="text-[18px] leading-[190%] text-[rgb(198,199,227)]">
+                  Biznesingiz uchun maqsadga yo‘naltirilgan, dizayni jozibali va
+                  yuqori konversiyaga ega landing sahifalar yaratamiz. Tezkor va
+                  samarali yechimlar bilan mijozlaringiz e’tiborini jalb
+                  qilamiz.
+                </p>
+              </div>
+              <a
+                class="primary-btn mx-auto flex w-fit items-center gap-3"
+                href=""
+                >Loyihani boshlash
+                <img src="./images/icons/arrow-narrow-right.svg" alt=""
+              /></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- nima uchun aynan biz -->
+      <section class="bg-section pb-[200px]">
+        <div
+          class="align-elements flex flex-col gap-10 overflow-hidden rounded-[20px] bg-[url('./images/png/highlight-mobile.webp')] bg-cover bg-no-repeat py-[120px] md:gap-5 md:bg-[url('./images/png/highlight.webp')] xl:flex-row xl:justify-between xl:p-[50px]"
+        >
+          <div class="flex-1">
+            <div class="mb-10 lg:mb-[89px]">
+              <h2 class="section-title mb-5">Nima uchun biz?</h2>
+              <p class="text-[24px] font-medium text-white">
+                Boshqalar va’da beradi, biz esa biz natija ko‘rsatamiz
+              </p>
+            </div>
+
+            <div class="mb-5 flex flex-col gap-4 md:mb-10 lg:mb-[80px]">
+              <p
+                class="flex items-center gap-6 text-[24px] font-medium text-white"
+              >
+                <img src="./images/icons/tick-circle.svg" alt="" />
+                <span>SEO optimallashgan va tezkor saytlar</span>
+              </p>
+              <p
+                class="flex items-center gap-6 text-[24px] font-medium text-white"
+              >
+                <img src="./images/icons/tick-circle.svg" alt="" />
+                <span>100% mobil moslashuvchan dizayn</span>
+              </p>
+              <p
+                class="flex items-center gap-6 text-[24px] font-medium text-white"
+              >
+                <img src="./images/icons/tick-circle.svg" alt="" />
+                <span>1 yillik bepul texnik qo‘llab-quvvatlash</span>
+              </p>
+              <p
+                class="flex items-center gap-6 text-[24px] font-medium text-white"
+              >
+                <img src="./images/icons/tick-circle.svg" alt="" />
+                <span>Sizga moslashtirilgan individual yechimlar</span>
+              </p>
+            </div>
+            <a
+              class="flex w-fit items-center gap-3 rounded-[200px] bg-white px-[25.5px] py-[13px] text-[20px] leading-[30.69px] font-medium md:mb-10"
+              href="#"
+            >
+              <span> Bepul Konsultatsiya</span>
+              <img src="./images/icons/arrow-up-right.svg" alt=""
+            /></a>
+          </div>
+          <div
+            class="fex-1 flex flex-col gap-[90px] rounded-[30px] border border-[rgba(255,255,255,0.4)] bg-[rgba(255,255,255,0.1)] px-[68px] py-[60px] text-white shadow-[inset_13.33px_13.33px_26.67px_1px_rgba(0,0,0,0.05)] backdrop-blur-[24px] md:flex-row md:justify-between md:px-[80px] md:py-[56px] lg:w-[848px]"
+          >
+            <div
+              class="flex flex-1 flex-col gap-[90px] text-center md:text-left"
+            >
+              <!-- 1 -->
+              <div>
+                <h2 class="text-[36px] font-bold md:text-[48px]">200+</h2>
+                <p class="mt-3 text-[18px] whitespace-nowrap md:text-[24px]">
+                  Bizdan mamnun mijozlar
+                </p>
+              </div>
+              <!-- 2 -->
+              <div>
+                <h2 class="text-[36px] font-bold md:text-[48px]">1200+</h2>
+                <p class="mt-3 text-[18px] md:text-[24px]">Veb saytlar</p>
+              </div>
+              <!-- 3 -->
+              <div>
+                <h2 class="text-[36px] font-bold md:text-[48px]">25+</h2>
+                <p class="mt-3 text-[18px] md:text-[24px]">Axborot tizimlari</p>
+              </div>
+            </div>
+            <div
+              class="flex flex-1 flex-col gap-[90px] text-center md:items-center md:text-left"
+            >
+              <!-- 4 -->
+              <div>
+                <h2 class="text-[36px] font-bold md:text-[48px]">10+</h2>
+                <p class="mt-3 text-[18px] md:text-[24px]">Veb portallar</p>
+              </div>
+              <!-- 5 -->
+              <div>
+                <h2 class="text-[36px] font-bold md:text-[48px]">40+</h2>
+                <p class="mt-3 text-[18px] md:text-[24px]">Mobil ilovalar</p>
+              </div>
+              <!-- 6 -->
+              <div>
+                <h2 class="text-[36px] font-bold md:text-[48px]">70+</h2>
+                <p class="mt-3 text-[18px] md:text-[24px]">Telegram botlar</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- loyihalar gapirsin -->
+
+      <section class="lg-[mb-200px] bg-section md:mb-[150px]">
+        <div class="w-full overflow-hidden px-[30px] lg:pl-[30px]">
+          <h2 class="section-title mb-[60px] text-center">
+            Loyihalar o'zi gapirsin!
+          </h2>
+          <div
+            class="mb-[60px] flex flex-wrap justify-center gap-[34px] lg:flex-nowrap"
+          >
+            <!-- loyiha1 -->
+            <div
+              class="group relative h-[581px] w-[378px] overflow-hidden rounded-xl"
+              href="#"
+            >
+              <img
+                src="./images/png/loyiha1.png"
+                alt="Preview"
+                class="h-full w-full object-cover"
+              />
+              <div
+                class="absolute inset-0 bg-[rgba(0,20,117,0.5)] to-transparent opacity-0 transition-all duration-500 group-hover:opacity-100"
+              ></div>
+              <a
+                href="#"
+                class="absolute inset-0 flex items-center justify-center opacity-0 transition-all duration-500 group-hover:opacity-100"
+              >
+                <!-- <span class="text-4xl text-white">→</span> -->
+                <img src="./images/icons/loyiha-icon.svg" alt="" />
+              </a>
+            </div>
+            <!-- loyiha2 -->
+            <div
+              class="group relative h-[581px] w-[378px] overflow-hidden rounded-xl"
+              href="#"
+            >
+              <img
+                src="./images/png/loyiha2.png"
+                alt="Preview"
+                class="h-full w-full object-cover"
+              />
+              <div
+                class="absolute inset-0 bg-[rgba(0,20,117,0.5)] to-transparent opacity-0 transition-all duration-500 group-hover:opacity-100"
+              ></div>
+              <a
+                href="#"
+                class="absolute inset-0 flex items-center justify-center opacity-0 transition-all duration-500 group-hover:opacity-100"
+              >
+                <!-- <span class="text-4xl text-white">→</span> -->
+                <img src="./images/icons/loyiha-icon.svg" alt="" />
+              </a>
+            </div>
+            <!-- loyiha3 -->
+            <div
+              class="group relative h-[581px] w-[378px] overflow-hidden rounded-xl"
+              href="#"
+            >
+              <img
+                src="./images/png/loyiha3.png"
+                alt="Preview"
+                class="h-full w-full object-cover"
+              />
+              <div
+                class="absolute inset-0 bg-[rgba(0,20,117,0.5)] to-transparent opacity-0 transition-all duration-500 group-hover:opacity-100"
+              ></div>
+              <a
+                href="#"
+                class="absolute inset-0 flex items-center justify-center opacity-0 transition-all duration-500 group-hover:opacity-100"
+              >
+                <!-- <span class="text-4xl text-white">→</span> -->
+                <img src="./images/icons/loyiha-icon.svg" alt="" />
+              </a>
+            </div>
+            <!-- loyiha4 -->
+            <div
+              class="group relative h-[581px] w-[378px] overflow-hidden rounded-xl"
+              href="#"
+            >
+              <img
+                src="./images/png/loyiha5.png"
+                alt="Preview"
+                class="h-full w-full object-cover"
+              />
+              <div
+                class="absolute inset-0 bg-[rgba(0,20,117,0.5)] to-transparent opacity-0 transition-all duration-500 group-hover:opacity-100"
+              ></div>
+              <a
+                href="#"
+                class="absolute inset-0 flex items-center justify-center opacity-0 transition-all duration-500 group-hover:opacity-100"
+              >
+                <!-- <span class="text-4xl text-white">→</span> -->
+                <img src="./images/icons/loyiha-icon.svg" alt="" />
+              </a>
+            </div>
+            <!-- loyiha5-->
+            <!-- lg:translate-x-1/4 -->
+            <div
+              class="group relative h-[581px] w-[378px] overflow-hidden rounded-xl"
+              href="#"
+            >
+              <img
+                src="./images/png/loyiha1.png"
+                alt="Preview"
+                class="h-full w-full object-cover"
+              />
+              <div
+                class="absolute inset-0 bg-[rgba(0,20,117,0.5)] to-transparent opacity-0 transition-all duration-500 group-hover:opacity-100"
+              ></div>
+              <a
+                href="#"
+                class="absolute inset-0 flex items-center justify-center opacity-0 transition-all duration-500 group-hover:opacity-100"
+              >
+                <img src="./images/icons/loyiha-icon.svg" alt="" />
+              </a>
+            </div>
+          </div>
+
+          <a
+            class="primary-btn mx-auto mb-[120px] flex w-fit items-center gap-3"
+            href="#"
+            ><span>Hoziroq bog'laning</span>
+            <img
+              class="rotate-[-45deg]"
+              src="./images/icons/arrow-narrow-right.svg"
+              alt=""
+          /></a>
+        </div>
+      </section>
+
+      <!-- 4bosqichli tartib bilan ishni amalga oshiramz -->
+
+      <section class="bg-section hidden pb-[200px]">
+        <div
+          class="md:align-elements mx-auto flex flex-col items-center justify-center 2xl:flex-row 2xl:px-[50px]"
+        >
+          <div
+            class="mb-5 bg-[url(./images/png/mobile-it.png)] bg-cover bg-center bg-no-repeat px-4 pt-[120px] pb-[60px] md:mb-5 md:pb-5 lg:w-full lg:rounded-[30px] lg:bg-[url('./images/png/it-image.png')] lg:px-[60px] lg:py-[80px] 2xl:h-[678px] 2xl:w-[898px]"
+          >
+            <h3
+              class="section-title mb-4 leading-[150%] lg:w-[700px] lg:text-[56px] lg:leading-[120%] lg:font-bold"
+            >
+              4 bosqichda tartib bilan ishni amalga oshiramiz!
+            </h3>
+            <p
+              class="mb-[60px] text-[18px] leading-[190%] font-medium text-white lg:w-[696px]"
+            >
+              Biz ish jarayonini aniq rejalashtirib, to‘rt bosqichda amalga
+              oshiramiz. Har bir qadam tartib bilan bajarilib, sifat va
+              samaradorlikka e’tibor qaratiladi. Bu yondashuv loyihaning izchil
+              rivojlanishini ta’minlab, natijada mukammal mahsulot yaratishga
+              yordam beradi.
+            </p>
+            <a
+              class="flex w-fit items-center gap-3 rounded-[200px] bg-white px-[25.5px] py-[13px] text-[20px] leading-[30.69px] font-medium md:mb-10"
+              href="#"
+            >
+              <span> Bepul Konsultatsiya</span>
+              <img src="./images/icons/arrow-up-right.svg" alt=""
+            /></a>
+          </div>
+          <div
+            class="flex flex-col items-center justify-center gap-5 px-4 md:grid md:grid-cols-2 lg:grid-cols-1 lg:gap-2 2xl:h-[678px] 2xl:max-w-[898px] 2xl:grid-cols-2 2xl:justify-between 2xl:gap-x-5"
+          >
+            <!-- 01 -->
+            <div
+              class="h-[327px] w-[300px] rounded-[30px] bg-[url('./images/png/01.png')] bg-cover bg-right-bottom bg-no-repeat pt-[50px] pl-10 lg:w-[330px] 2xl:w-[400px]"
+            >
+              <h2 class="mb-8 text-[32px] text-white">Buyurtma</h2>
+              <p class="w-[280px] text-[18px] leading-[190%] text-white">
+                Saytda ma’lumot qoldiring yoki qo’ng’iroq qilib bog’laning
+              </p>
+            </div>
+            <!-- 02 -->
+            <div
+              class="h-[327px] w-[300px] rounded-[30px] bg-[url('./images/png/02.png')] bg-cover bg-right-bottom bg-no-repeat pt-[50px] pl-10 lg:w-[330px] 2xl:w-[400px]"
+            >
+              <h2 class="mb-8 text-[32px] text-white">Muhokama</h2>
+              <p class="w-[280px] text-[18px] leading-[190%] text-white">
+                Siz bilan oflayn yoki onlayn uchrashgan holda loyihani to’liq
+                muhokama qilamiz
+              </p>
+            </div>
+            <!-- 03 -->
+            <!-- <div
+              class="h-[327px] w-[300px] rounded-[30px] bg-[url('./images/png/03.png')] bg-cover bg-right-bottom bg-no-repeat pt-[50px] pl-10 lg:w-[330px] 2xl:w-[400px]"
+            >
+              <h2 class="mb-8 text-[32px] text-white">Shartnoma</h2>
+              <p class="w-[280px] text-[18px] leading-[190%] text-white">
+                Kelishuvga ko’ra shartnomani tasdiqlaymiz va ishga tushiramiz
+              </p>
+            </div> -->
+            <!-- 04 -->
+            <!-- <div
+              class="h-[327px] w-[300px] rounded-[30px] bg-[url('./images/png/04.png')] bg-cover bg-right-bottom bg-no-repeat pt-[50px] pl-10 lg:w-[330px] 2xl:w-[400px]"
+            >
+              <h2 class="mb-8 text-[32px] text-white">Topshirish</h2>
+              <p class="w-[280px] text-[18px] leading-[190%] text-white">
+                Tayyoq bo’lgan loyihani foydalanish uchun taqdim etamiz
+              </p>
+            </div> -->
+          </div>
+        </div>
+      </section>
+
+      <!-- bizning mijozlar -->
+      <section class="pb-[120px] 2xl:pb-[200px]">
+        <h2 class="section-title mb-10 text-center">Bizning mijozlar</h2>
+        <div
+          class="flex justify-between bg-[url('./images/png/client.png')] bg-cover bg-center bg-no-repeat px-[50px] py-10"
+        >
+          <img src="./images/svg/soliq.svg" alt="" />
+          <img class="hidden md:block" src="./images/svg/soliq.svg" alt="" />
+          <img class="hidden lg:block" src="./images/svg/soliq.svg" alt="" />
+          <img class="hidden lg:block" src="./images/svg/soliq.svg" alt="" />
+          <img class="hidden lg:block" src="./images/svg/soliq.svg" alt="" />
+          <img class="hidden 2xl:block" src="./images/svg/soliq.svg" alt="" />
+        </div>
+      </section>
+
+      <!-- faq -->
+      <section class="pb-[120px] md:pb-[150px] lg:pb-[180px] 2xl:pb-[200px]">
+        <div>
+          <h2 class="section-title mb-20 px-4 text-center">
+            <b>FAQ</b> - Hamma savolingizga javob tayyor
+          </h2>
+
+          <div class="mx-auto flex max-w-[1496px] flex-col gap-3 px-5">
+            <!-- Accordion Item -->
+            <div class="rounded-lg border border-white px-[40px] py-[38px]">
+              <button
+                class="mb-[29px] flex w-full cursor-pointer items-center justify-between rounded-[16px]"
+              >
+                <span class="text-[24px] text-white"
+                  >Web sayt yaratish qancha vaqt oladi?</span
+                >
+                <span class="plus text-[30px] text-white">-</span>
+              </button>
+              <div class="leading-[200%] text-white">
+                Web sayt yaratish muddati uning murakkabligiga bog'liq:
+                <ul class="flex flex-col">
+                  <li>Vizitka sayti: 2–7 kun</li>
+                  <li>Korporativ sayt: 1–3 hafta</li>
+                  <li>Internet do‘kon: 2–3 hafta</li>
+                  <li>Katta portal yoki tizim: 1–6 oy</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Accordion Item -->
+            <div
+              class="rounded-lg border border-white px-[40px] py-[38px] text-white"
+            >
+              <button
+                class="flex w-full items-center justify-between rounded-lg"
+              >
+                <span class="text-[24px]"
+                  >Dasturlashni o‘rganish uchun qaysi tilni tanlash kerak?</span
+                >
+                <span class="text-[30px]">+</span>
+              </button>
+              <!-- <div class="">
+                Bu sizning maqsadingizga bog‘liq. Web dasturlash uchun
+                **JavaScript**, Backend uchun **Python yoki Node.js** yaxshi
+                tanlov.
+              </div> -->
+            </div>
+            <!-- Accordion Item -->
+            <div
+              class="rounded-lg border border-white px-[40px] py-[38px] text-white"
+            >
+              <button
+                class="flex w-full items-center justify-between rounded-lg"
+              >
+                <span class="text-[24px]"
+                  >Hosting va domen o‘rtasidagi farq nima?</span
+                >
+                <span class="text-[30px]">+</span>
+              </button>
+              <!-- <div class="">
+                Bu sizning maqsadingizga bog‘liq. Web dasturlash uchun
+                **JavaScript**, Backend uchun **Python yoki Node.js** yaxshi
+                tanlov.
+              </div> -->
+            </div>
+            <!-- Accordion Item -->
+            <div
+              class="rounded-lg border border-white px-[40px] py-[38px] text-white"
+            >
+              <button
+                class="flex w-full items-center justify-between rounded-lg"
+              >
+                <span class="text-[24px]"
+                  >Sayt tezligini oshirish uchun nimalarga e’tibor berish
+                  kerak?</span
+                >
+                <span class="text-[30px]">+</span>
+              </button>
+              <!-- <div class="">
+                Bu sizning maqsadingizga bog‘liq. Web dasturlash uchun
+                **JavaScript**, Backend uchun **Python yoki Node.js** yaxshi
+                tanlov.
+              </div> -->
+            </div>
+            <!-- Accordion Item -->
+            <div
+              class="rounded-lg border border-white px-[40px] py-[38px] text-white"
+            >
+              <button
+                class="flex w-full items-center justify-between rounded-lg"
+              >
+                <span class="text-[24px]"
+                  >IT sohasida tajribasiz ish topish mumkinmi?</span
+                >
+                <span class="text-[30px]">+</span>
+              </button>
+              <!-- <div class="">
+                Bu sizning maqsadingizga bog‘liq. Web dasturlash uchun
+                **JavaScript**, Backend uchun **Python yoki Node.js** yaxshi
+                tanlov.
+              </div> -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- form -->
+      <section class="pb-10">
+        <div
+          class="gap-[37px] rounded-[32px] bg-[url('./images/png/from-mobile.png')] bg-cover bg-center bg-no-repeat px-4 py-[80px] lg:mx-auto lg:flex lg:w-full lg:bg-[url('images/png/form-laptop.png')] lg:px-[90px] lg:py-[80px] 2xl:w-[1496px]"
+        >
+          <div class="mb-10 lg:w-[643px]">
+            <h2 class="section-title mb-[30px] lg:w-full">
+              Mukammal sayt xohlaysizmi? Biz tayyormiz!
+            </h2>
+            <p
+              class="w-[331px] text-white lg:w-full lg:text-[20px] lg:leading-[180%]"
+            >
+              Mukammal va zamonaviy vebsaytga ehtiyojingiz bormi? Biz sizga eng
+              sifatli, tezkor va kreativ yechimlarni taklif qilamiz!
+            </p>
+          </div>
+          <!-- form -->
+          <div
+            class="rounded-[30px] border border-[rgba(255,255,255,0.4)] bg-[rgba(255,255,255,0.1)] px-5 py-[30px] shadow-[inset_13.33px_13.33px_26.67px_1px_rgba(0,0,0,0.05)] backdrop-blur-[24px] lg:w-[512px] lg:p-10"
+          >
+            <form class="w-full">
+              <label class="mb-10 flex flex-col">
+                <span class="mb-3 text-white">Ismingiz</span>
+                <input
+                  class="rounded-[12px] border border-[rgba(255,255,255,0.3)] px-5 py-[22px] text-white outline-none placeholder:text-[#8F90B1]"
+                  type="text"
+                  placeholder="Ismingizni yozing"
+                />
+              </label>
+
+              <label class="mb-10 block">
+                <span class="mb-3 block text-white">Telefon raqam</span>
+                <div
+                  class="flex items-center rounded-[12px] border border-[rgba(255,255,255,0.3)] px-5 py-[22px] text-white outline-none"
+                >
+                  <img class="mr-[10px]" src="./images/icons/UZ.svg" alt="" />
+                  <span class="mr-5 text-lg text-white">+998</span>
+                  <input
+                    class="text-white outline-none placeholder:text-[#8F90B1]"
+                    type="tel"
+                    placeholder="00 000-00-00"
+                  />
+                </div>
+              </label>
+              <button
+                class="primary-btn flex w-full items-center justify-center gap-3"
+              >
+                <span class="text-[20px ] leading-[30.69px] font-medium"
+                  >Yuborish</span
+                >
+                <img src="./images/icons/arrow-up-right-white.png" alt="" />
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- footer -->
+    <footer
+      class="bg-[url('./images/png/Ellipse-mobile-footer.png')] bg-contain bg-bottom bg-no-repeat md:bg-cover lg:bg-[url('./images/png/Ellipse-footer.png')]"
+    >
+      <!-- footer top -->
+      <section
+        class="flex h-[350px] flex-col bg-[url('./images/png/footer-bg.png')] bg-cover bg-center bg-no-repeat"
+      >
+        <div
+          style="
+            border-image: linear-gradient(
+                90deg,
+                #17144a00,
+                #222196ff,
+                #222196ff,
+                #070730ff
+              )
+              1;
+          "
+          class="align-elements mt-auto flex flex-col justify-between gap-10 border-b pb-10 md:grid md:grid-cols-2 lg:place-content-between 2xl:flex 2xl:flex-row 2xl:items-end 2xl:justify-between"
+        >
+          <!-- socials -->
+          <div class="order-4 md:mt-[30px] lg:mt-0 xl:order-1">
+            <p class="mb-[15px] text-[#8F90B1]">
+              Bizni ijtimoiy tarmoqlarda kuzatib boring!
+            </p>
+            <div class="flex items-center gap-4">
+              <a href="#">
+                <img src="./images/icons/footer-telegram.svg" alt="" />
+              </a>
+              <a href="#">
+                <img src="./images/icons/footer-faceboook.svg" alt="" />
+              </a>
+              <a href="#">
+                <img src="./images/icons/footer-insta.svg" alt="" />
+              </a>
+              <a href="#">
+                <img src="./images/icons/footer-ba.svg" alt="" />
+              </a>
+              <a href="#">
+                <img src="./images/icons/footer-linkedin.svg" alt="" />
+              </a>
+            </div>
+          </div>
+          <!-- email -->
+          <div class="order-1">
+            <p class="mb-[15px] text-[#8F90B1]">E-mail</p>
+            <a class="text-[24px] text-white" href="#">farmarkaz@ferghana.uz</a>
+          </div>
+
+          <!-- telefon -->
+          <div class="order-2">
+            <p class="mb-[15px] text-[#8F90B1]">Telefon raqam:</p>
+            <a class="text-[24px] text-white" href="#">+998 73 249 12 34</a>
+          </div>
+          <!-- manzil -->
+          <div class="order-3">
+            <p class="mb-[15px] text-[#8F90B1]">Manzil:</p>
+            <a class="text-[24px] text-white" href="#"
+              >Farg'ona viloyati, Farg'ona shahri, ko'ch. Al-Farg'oniy, 53</a
+            >
+          </div>
+        </div>
+      </section>
+      <!-- footer bottom -->
+      <section class="relative pt-[200px] pb-10 md:pt-[100px]">
+        <div class="align-elements">
+          <div
+            class="mb-[60px] flex flex-col gap-[30px] text-[24px] text-white md:flex-row md:justify-center"
+          >
+            <a href="#">Xizmatlar</a>
+            <a href="#">Loyihalarimiz</a>
+            <a href="#">FAQ</a>
+          </div>
+          <p class="text-white md:w-full md:text-center">
+            © PremiumSoft – Barcha huquqlar himoyalangan.
+          </p>
+
+          <a
+            class="absolute right-[100px] bottom-[60px] hidden rounded-full bg-[linear-gradient(4.57deg,_rgba(0,0,0,0.08)_26.838%,_rgba(0,0,0,0)_50.146%),radial-gradient(100%_100%_at_50%_0%,_rgba(255,255,255,0.3),_rgba(255,255,255,0)_100%),linear-gradient(89.43deg,_rgb(129,70,255)_0.466%,_rgb(153,10,207)_100.641%)] p-4 hover:shadow-[0px_0px_29.6px_0px_rgb(135,56,246)] xl:inline-block"
+            href="#"
+            ><img src="./images/icons/chevron-right.svg" alt=""
+          /></a>
+        </div>
+      </section>
+    </footer>
+    <script>
+      const sitebar = document.querySelector("#sitebar");
+
+      function showSitebar() {
+        sitebar.classList.remove("hidden");
+      }
+      function closeSitebar() {
+        sitebar.classList.add("hidden");
+      }
+    </script>
+  </body>
+</html>
